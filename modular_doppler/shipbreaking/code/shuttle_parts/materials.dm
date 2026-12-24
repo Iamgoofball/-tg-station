@@ -89,6 +89,7 @@ GLOBAL_LIST_INIT(aluminum_recipes, list(
 		MATERIAL_THERMAL = 7,
 		MATERIAL_CHEMICAL = 5,
 	)
+
 /datum/material/nanocarbon/on_accidental_mat_consumption(mob/living/carbon/victim, obj/item/source_item)
 	. = ..()
 	victim.apply_damage(10, BRUTE, BODY_ZONE_HEAD, wound_bonus = 5)
